@@ -18,7 +18,7 @@ Both are left out of Android’s own backups. Uninstalling the app, or clearing 
 
 ## Files you make
 
-**Backups** are encrypted. They go only where you choose with Android’s file picker. If you choose a folder of a cloud service, that service’s own app uploads the file, under its own privacy policy, and cannot read what is in it without your password or recovery key.
+**Backups** are encrypted. They go only where you choose with Android’s file picker, or to the app you choose when you send one. If that is a cloud or email service, its own app uploads the file, under its own privacy policy, and cannot read what is in it without your password or recovery key.
 
 **Exports** to other apps are made only when you ask for them. Most are not encrypted, because the other app could not read them otherwise. The app warns you before it makes one.
 
